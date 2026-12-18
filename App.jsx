@@ -1,7 +1,7 @@
 import Checkout from "./checkout.jsx";
 import Cart from "./cart.jsx";
 import { useState } from "react";
-import { Routes, Route, } from "react-router-dom";
+import { Routes, Route, Link } from "react-router-dom";
 import Navbar, { Footer } from "./Navbar.jsx";
 import Menu from "./Menu.jsx";
 import "./App.css";
@@ -18,11 +18,11 @@ function Home({addToCart}) {
  <div className="text-image">
  <h1 className="text-white" style={{ color: '#fff' }}>Food Fresh</h1>
  <h2 className="text-white" style={{ color: '#fff' }}> Delivered to Your Door</h2>
-  <p className="text-white" style={{ color: '#fff' }}>Delicious meals made with quality ingridents
-    <br></br> order now and enjoy tast at home</p>  
-  <img src="burger11.png" alt="Burger" className="burger-image" />
-  <br></br>
+ <p className="text-white" style={{ color: '#fff' }}>Delicious meals made with quality ingredients <br></br> order now and enjoy taste at home</p>
+<br></br>
+<Link to="/menu">
   <button className="order-button">Order Now</button>
+</Link>
 
 </div>
 <h2 className="point">Popular Menu</h2>

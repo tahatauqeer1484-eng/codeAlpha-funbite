@@ -17,9 +17,12 @@ function Navbar({ cart, openCart }) {
         <h1>Fun<span>Bite</span></h1>
       </div>
 
-      <Link to="/">Home</Link>
-      <Link to="/menu">Menu</Link>
-      <Link to="/login">Login</Link>
+            <div className="nav-links">
+        <Link to="/">Home</Link>
+        <Link to="/menu">Menu</Link>
+        <Link to="/login">Login</Link>
+      </div>
+
 
       <button
         type="button"
@@ -47,7 +50,7 @@ function Footer() {
       <h1>FunBite</h1>
       <br></br>
       <div className="phon-icons">
-       <h2>contact us</h2> ## 033244455599
+       <h2>contact us</h2>  033244455599
         <FaPhone/></div>
     <div className="Email-icon">
         support@codealpha.tech
